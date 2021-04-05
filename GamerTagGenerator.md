@@ -1,0 +1,1 @@
+Generator subclass for generating gamer tags.
